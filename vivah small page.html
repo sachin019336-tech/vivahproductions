@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Vivah Productions | Premium Studio Mohali</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,400&family=Montserrat:wght@300;400;600&display=swap');
+        
+        :root { --gold: #c5a059; }
+        
+        body { 
+            font-family: 'Montserrat', sans-serif; 
+            color: #fff; 
+            margin: 0;
+            background-color: #000;
+            /* 🖼️ BACKGROUND IMAGE - Locked for cinematic feel */
+            background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.85)), 
+                              url('https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=2000&auto=format&fit=crop'); 
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+        }
+
+        h1, h2, h3 { font-family: 'Cormorant Garamond', serif; }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+        }
+
+        .gold-text { color: var(--gold); }
+        .btn-gold { background: var(--gold); color: #000; font-weight: 600; transition: 0.3s; }
+        .btn-gold:hover { background: #e2bd78; transform: translateY(-2px); }
+        
+        .portfolio-img {
+            transition: 0.5s;
+            filter: grayscale(30%);
+        }
+        .portfolio-img:hover {
+            filter: grayscale(0%);
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="scroll-smooth">
+
+    <!-- Header / Hero -->
+    <header class="min-h-screen flex items-center justify-center text-center px-4">
+        <div class="glass p-12 md:p-20 max-w-5xl">
+            <span class="gold-text uppercase tracking-[0.5em] text-xs mb-4 block">Premium Wedding Studio</span>
+            <h1 class="text-5xl md:text-8xl mb-6">The Vivah Productions</h1>
+            <p class="text-lg md:text-xl italic opacity-70 mb-10">Capturing the soul of your celebration in Mohali & beyond.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-6">
+                <a href="#booking" class="btn-gold px-10 py-4 rounded-full uppercase text-xs tracking-widest">Book Your Date</a>
+                <a href="https://wa.me/919988025185" class="glass px-10 py-4 rounded-full uppercase text-xs tracking-widest hover:bg-white hover:text-black transition">WhatsApp Us</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Studio Portfolio -->
+    <section class="py-24 px-6 max-w-7xl mx-auto">
+        <h2 class="text-4xl md:text-6xl text-center mb-16 italic">Studio Portfolio</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="overflow-hidden rounded-xl glass aspect-[3/4]">
+                <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?q=80&w=800&auto=format&fit=crop" class="portfolio-img w-full h-full object-cover">
+            </div>
+            <div class="overflow-hidden rounded-xl glass aspect-[3/4] md:mt-12">
+                <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=800&auto=format&fit=crop" class="portfolio-img w-full h-full object-cover">
+            </div>
+            <div class="overflow-hidden rounded-xl glass aspect-[3/4]">
+                <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?q=80&w=800&auto=format&fit=crop" class="portfolio-img w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing / Booking -->
+    <section id="booking" class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-5xl italic mb-4">Investment Collections</h2>
+                <div class="w-20 h-1 bg-[#c5a059] mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Pre-Wedding -->
+                <div class="glass p-10 flex flex-col text-center">
+                    <h3 class="text-2xl mb-2">Pre-Wedding</h3>
+                    <div class="gold-text text-3xl font-light mb-8">₹35,000</div>
+                    <ul class="text-sm space-y-4 mb-10 opacity-70 flex-grow">
+                        <li>1 Day Professional Shoot</li>
+                        <li>Creative Concept Direction</li>
+                        <li>Cinematic Edit Teaser</li>
+                        <li>40+ Edited High-Res Images</li>
+                    </ul>
+                    <a href="https://wa.me/919988025185" class="border border-white/20 py-3 rounded-lg hover:bg-white hover:text-black transition uppercase text-xs tracking-widest">Enquire</a>
+                </div>
+
+                <!-- Single Day -->
+                <div class="glass p-10 flex flex-col text-center border-2 border-[#c5a059] relative scale-105 bg-black/40">
+                    <span class="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#c5a059] text-black px-4 py-1 rounded-full text-[10px] uppercase font-bold tracking-tighter">Most Popular</span>
+                    <h3 class="text-2xl mb-2">Single Day</h3>
+                    <div class="gold-text text-3xl font-light mb-8">₹75,000</div>
+                    <ul class="text-sm space-y-4 mb-10 opacity-90 flex-grow">
+                        <li>Full Day Wedding Coverage</li>
+                        <li>Candid + Traditional Shots</li>
+                        <li>4K Highlight Movie</li>
+                        <li>Digital Photo Gallery</li>
+                    </ul>
+                    <a href="https://wa.me/919988025185" class="btn-gold py-3 rounded-lg uppercase text-xs tracking-widest">Reserve Date</a>
+                </div>
+
+                <!-- Grand Wedding -->
+                <div class="glass p-10 flex flex-col text-center">
+                    <h3 class="text-2xl mb-2">Grand Wedding</h3>
+                    <div class="gold-text text-3xl font-light mb-8">₹1,25,000</div>
+                    <ul class="text-sm space-y-4 mb-10 opacity-70 flex-grow">
+                        <li>2–3 Days Event Coverage</li>
+                        <li>Drone Aerial Cinematography</li>
+                        <li>Pre-Wedding Shoot Included</li>
+                        <li>Premium Leather Album</li>
+                    </ul>
+                    <a href="https://wa.me/919988025185" class="border border-white/20 py-3 rounded-lg hover:bg-white hover:text-black transition uppercase text-xs tracking-widest">Enquire</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <footer class="py-20 px-6 text-center glass border-none rounded-none mt-20">
+        <h2 class="text-3xl italic mb-6">The Vivah Productions</h2>
+        <div class="space-y-2 opacity-60 text-sm mb-10">
+            <p><i class="fas fa-map-marker-alt gold-text mr-2"></i> Phase 11, Mohali, Punjab</p>
+            <p><i class="fas fa-phone gold-text mr-2"></i> +91 99880 25185</p>
+        </div>
+        <div class="flex justify-center gap-8 text-2xl mb-12">
+            <a href="https://instagram.com/thevivahproductions" target="_blank" class="hover:gold-text transition"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/919988025185" target="_blank" class="hover:gold-text transition"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p class="text-[10px] tracking-[0.5em] opacity-30">© 2026 THE VIVAH PRODUCTIONS</p>
+    </footer>
+
+</body>
+</html>
